@@ -2,6 +2,13 @@
 
 What changed in each Savage Wind release. The `test` branch holds what the next one will contain.
 
+## This fork, on top of 0.7.1-beta.1
+
+### Added
+
+- **Gameplay > Glitches > Bow Lift Smuggle Slide (BLSS)**, on by default: brings back the speedrun glitch that version
+  1.8.0 of the game removed. The game code is built again on the first start (a few minutes).
+
 ## 0.7.1 (0.7.1-beta.1) - 2026-12-09
 
 Beta 1's fixes and the community's options: ray tracing on AMD, wider and taller screens, the Divine Beasts' map on

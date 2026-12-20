@@ -308,6 +308,9 @@ SITES = [
     # shortening its timers is what used to hide the stamina wheel.
     Site('rune_no_cd_bomb', 'code', '7200001f f8696908 52800a09 9a891149 bc696900 a8c27bfd d65f03c0', 4),
     Site('rune_no_cd_stasis', 'code', 'bd004660 94000000/fc000000 14000000/fc000000 2f00e402 14000000/fc000000', 0),
+    # Bow Lift Smuggle Slide (tools/patches.py _blss; runtime/assists.c rt_blss): mov x3, x0, the collision group
+    # ignored by the ray Link casts ahead of him while he steps up.
+    Site('blss_step_ray', 'code', 'aa0003e3 f9422ce7/ffc003ff 9101a3e0 52800061 528001e2 52801004 390003ff 2a1f03e5', 0),
     # Cooking's great success (tools/patches.py _cook_great_success; runtime/assists.c rt_cook_great_success): after a
     # cook, the result's bonus check adds up the dish's success rate, rolls a random percentage and takes the bonus
     # when the rate is above it (1.9.0 0x7000cfe9e0: b.gt to the bonus at 0x7000cfea00). With the option on the branch
@@ -714,6 +717,7 @@ OPTIONAL_GROUPS = [
     OPT_TWO_SITES,
     ('lookat_update',),  # (the free camera: without it Home does nothing)
     ('cook_great_success',),  # (the cooking assist: a version without the check goes without it)
+    ('blss_step_ray',),  # (Bow Lift Smuggle Slide: a version whose ray has no group never lost it)
     ('gyro_scene_actor',),
     ('surf_contact', 'surf_boost_remove', 'surf_jump_request'),
     ('stale_actor_helper', 'stale_actor_helper2', 'stale_actor_kind', 'stale_actor_target', 'stale_actor_flag',
@@ -985,6 +989,7 @@ KNOWN = {
         'rune_no_cd_bomb': 0x7000cc12b8,
         'rune_no_cd_stasis': 0x7000b3d300,
         'cook_great_success': 0x7000cfe9e0,
+        'blss_step_ray': 0x7000c95f60,
         'cam_stick': 0x7000d57fe0,
         'cam_stick_end': 0x7000d5801c,
         'horse_cam_lr': 0x7000c29000,

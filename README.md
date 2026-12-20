@@ -13,6 +13,13 @@
 (Nintendo Switch, version 1.9.0) into a native application for Windows, Linux and macOS on Apple Silicon, built from
 your own copy of the game.
 
+> [!NOTE]
+> **This is an unofficial fork** of [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp)
+> (0.7.1-beta.1). It adds one option, on by default: **Gameplay > Glitches > Bow Lift Smuggle Slide (BLSS)** in the
+> Savage Wind menu (F1), the speedrun glitch that version 1.8.0 of the game removed. Turn off **Check for updates** in
+> Savage Wind Configuration: an update installs the official release, without the option.
+> Download the fork from its own [Releases](../../releases) page.
+
 <p align="center">
   <img src="https://i.imgur.com/BaTJyr9.jpg" alt="Screenshot of Savage Wind" width="24%">
   <img src="https://i.imgur.com/USibLkg.jpg" alt="Screenshot of Savage Wind" width="24%">
