@@ -1,5 +1,19 @@
 <p align="center"><img src="docs/media/banner.png" alt="Savage Wind" width="640"></p>
 
+<h3 align="center">This fork adds the Bow Lift Smuggle Slide (BLSS)</h3>
+
+Unofficial fork of [Savage Wind Recomp](https://github.com/Revivedx/SavageWindRecomp) 0.7.1-beta.1 that **brings back
+the BLSS**, the speedrun glitch that version 1.8.0 of the game removed: Link slides along with the object he holds.
+
+- **On by default.** To turn it off: Savage Wind menu (F1) > **Gameplay > Glitches**.
+- **Download it** from this fork's [Releases](../../releases) page. The Download link below is the official version,
+  without the BLSS.
+- **Turn off "Check for updates"** in Savage Wind Configuration: an update installs the official version.
+
+Everything below is the official README.
+
+---
+
 <p align="center">
   <a href="https://github.com/Revivedx/SavageWindRecomp/releases/latest"><b>Download</b></a> ·
   <a href="#get-started">Get started</a> ·
@@ -12,13 +26,6 @@
 **Savage Wind Recomp** is a work-in-progress static recompilation of *The Legend of Zelda: Breath of the Wild*
 (Nintendo Switch, version 1.9.0) into a native application for Windows, Linux and macOS on Apple Silicon, built from
 your own copy of the game.
-
-> [!NOTE]
-> **This is an unofficial fork** of [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp)
-> (0.7.1-beta.1). It adds one option, on by default: **Gameplay > Glitches > Bow Lift Smuggle Slide (BLSS)** in the
-> Savage Wind menu (F1), the speedrun glitch that version 1.8.0 of the game removed. Turn off **Check for updates** in
-> Savage Wind Configuration: an update installs the official release, without the option.
-> Download the fork from its own [Releases](../../releases) page.
 
 <p align="center">
   <img src="https://i.imgur.com/BaTJyr9.jpg" alt="Screenshot of Savage Wind" width="24%">
